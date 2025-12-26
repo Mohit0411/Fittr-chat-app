@@ -48,7 +48,6 @@ app.*.map.json
 .flutter-plugins
 .flutter-plugins-dependencies
 .packages
-pubspec.lock
 *.g.dart
 *.freezed.dart
 *.mocks.dart
